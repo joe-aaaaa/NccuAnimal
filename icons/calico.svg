@@ -10,7 +10,7 @@
   </defs>
   <rect width="512" height="512" fill="#003eca"/>
   <g transform="translate(256 256) scale(6.15) translate(-14 60)" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="white" stroke-width="9" fill="white" filter="url(#edge)">
+    <g stroke="#fff5e3" stroke-width="9" fill="#fff5e3" filter="url(#edge)">
       <use href="#head"/><use href="#whiskers"/>
     </g>
     <g stroke="#232323" stroke-width="2.65" fill="#232323">

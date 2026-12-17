@@ -48,7 +48,7 @@ function illustrate(scene, species) {
     +path('M-57 -80Q-70 -58 -55 -39');
   const mongoose = path('M-30 -29Q-59 -20 -80 -36Q-77 -11 -32 -15L-29 -4L-17 -3L-20 -15L9 -15L12 -3H24L20 -20L34 -26L54 -38L34 -46Q26 -57 18 -51Q12 -62 7 -52L6 -44C-22 -55 -33 -42 -30 -29Z',paper)
     +path('M20 -50Q17 -40 26 -40M-22 -35L-18 -39M-13 -34L-9 -38M-5 -33L-1 -37')
-    +dot(34,-40,2.8)+dot(53,-38,3)+path('M18 -31Q32 -28 42 -35Q34 -21 22 -23Z','white');
+    +dot(34,-40,2.8)+dot(53,-38,3)+path('M18 -31Q32 -28 42 -35Q34 -21 22 -23Z',paper);
   const snake = path('M-57 -19Q-47 0 -15 -4C17 0 39 -12 21 -35Q10 -48 28 -49C60 -48 55 -77 25 -71C-1 -70 -10 -45 4 -25Q14 -12 -21 -20Q-38 -25 -45 -15Z',paper)
     +path('M-44 -15Q-35 -10 -17 -12M1 -48L12 -43M2 -37L14 -34M8 -26L19 -25M12 -15L22 -18')
     +dot(34,-62,3)+pen('M44 -55L55 -52L62 -55M55 -52L60 -47');
@@ -79,7 +79,7 @@ function illustrate(scene, species) {
   const flower = path('M0 0Q4 -10 0 -23M1 -8Q-14 -15 -13 -7Z')+dot(0,-24,7,blue)+dot(0,-24,3,paper);
   const home = meadow+g(house,105,141,.92)+g(tree,275,143,.75);
   const campus = meadow+g(school,172,131,.94)+g(tree,290,134,.7);
-  // Paint a wider white silhouette behind each cover animal.
+  // Paint a wider beige silhouette behind each cover animal.
   const sticker = (figure, width = 9) => `<g class="sticker-edge" stroke-width="${width}">${figure}</g>${figure}`;
   const roundBody = path('M-28 -3C-72 -6 -58 -61 -13 -58C24 -55 39 -9 19 -3Q12 1 7 -7Q-9 -3 -28 -3Z',paper);
   const plump = animals[species]?.replace(body,roundBody);
@@ -127,7 +127,7 @@ function illustrate(scene, species) {
       +path('M157 81H216Q244 98 206 94L167 89Z',ink)
       +path('M179 56H195Q196 71 187 74Q178 70 179 56Z',ochre),
     pangolin:()=>meadow+path('M36 172Q37 135 65 134L189 134Q200 154 193 172Z',paper)+animal(161,139,1.5)
-      +path('M196 112Q212 101 229 111Q216 113 232 134L223 129Q230 148 213 165L210 150L202 160Q202 133 196 112Z','white')
+      +path('M196 112Q212 101 229 111Q216 113 232 134L223 129Q230 148 213 165L210 150L202 160Q202 133 196 112Z',paper)
       +path('M204 118Q206 138 211 143M216 128L216 140')+g(flower,100,171)+g(heart,232,67),
     mongoose:()=>base+g(bin,257,171,1.25)+animal(146,173,1.13)+pen('M194 92L208 76M207 99L221 92')+g(grass,64,170),
     snake:()=>base+g(temple,218,144,1.05)+g(student,87,166,1.18)+animal(151,185,.89)+g(star,94,52)

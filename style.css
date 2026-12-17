@@ -60,7 +60,7 @@ button:disabled {opacity:.6}
 #home h1 {transform:rotate(-2deg); padding-left:.45em}
 #cover {width:min(100%,560px); margin:8px auto}
 #cover .sticker-edge {filter:url(#ink)}
-#cover .sticker-edge path {stroke:white}
+#cover .sticker-edge path {stroke:var(--paper)}
 #cover svg,.picture svg,.card svg {width:100%}
 #home button,#album>button {margin:20px auto 0}
 #start,#again {font-size:24px; padding:13px 37px; gap:24px}
@@ -83,7 +83,7 @@ article {padding:12px}
   display:flex; gap:5px;
 }
 .species-tag,.score-tag {
-  background:var(--blue); color:white; border-radius:8px;
+  background:var(--blue); color:var(--paper); border-radius:8px;
   font-size:15px; line-height:1.4; padding:3px 10px;
 }
 .score-tag {display:flex; align-items:center; gap:4px; padding-inline:7px}
@@ -143,7 +143,7 @@ body.landing {background:var(--blue); color:var(--paper)}
 #detailTitle {outline:none; font-size:1.05em; padding-top:.55em; margin-top:.55em}
 #detailTitle::before {border-top:1.5px solid}
 #detail p {font-size:.94em; margin:.35em 0 0}
-#detail button {color:white; width:auto; margin:18px auto 0}
+#detail button {color:var(--paper); width:auto; margin:18px auto 0}
 @media(max-width:520px){
   #detail {font-size:clamp(14px,3.8vw,17px)}
   .student {gap:3%; padding:6% 3.5%}
