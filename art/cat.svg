@@ -95,11 +95,11 @@
 <path fill="#e77c35" d="M108 135Q110 83 181 86Q161 143 108 148Z"/>
 <path fill="#302e30" d="M183 86Q251 85 255 143Q207 162 183 86Z"/>
 <ellipse fill="#302e30" cx="149" cy="137" rx="7" ry="10" transform="rotate(0 149 137)"/>
-<ellipse fill="#fff5e3" cx="147" cy="134" rx="2.5" ry="2.5" transform="rotate(0 147 134)"/>
+<ellipse fill="white" cx="147" cy="134" rx="2.5" ry="2.5" transform="rotate(0 147 134)"/>
 <ellipse fill="#ed9c78" cx="146" cy="154" rx="10" ry="4" transform="rotate(0 146 154)"/>
 <ellipse fill="#fad178" cx="213" cy="137" rx="10" ry="12" transform="rotate(0 213 137)"/>
 <ellipse fill="#302e30" cx="213" cy="137" rx="7" ry="10" transform="rotate(0 213 137)"/>
-<ellipse fill="#fff5e3" cx="211" cy="134" rx="2.5" ry="2.5" transform="rotate(0 211 134)"/>
+<ellipse fill="white" cx="211" cy="134" rx="2.5" ry="2.5" transform="rotate(0 211 134)"/>
 <ellipse fill="#ed9c78" cx="210" cy="154" rx="10" ry="4" transform="rotate(0 210 154)"/>
 <ellipse fill="#af5945" cx="181" cy="155" rx="6" ry="4" transform="rotate(0 181 155)"/>
 <path stroke="#302e30" fill="none" stroke-width="2.6" stroke-linecap="round" d="M181 158v8q-7 9 -14 1M181 166q7 9 14 1M127 163l-36 -4M128 169l-33 6M235 163l36 -4M234 169l33 6"/>
