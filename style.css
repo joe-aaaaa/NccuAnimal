@@ -50,7 +50,7 @@ button:nth-child(even)::before {transform:rotate(.45deg)}
   filter:url(#ink);
 }
 #back::before {transform:rotate(180deg)}
-button:focus-visible {outline:2px dashed var(--blue); outline-offset:6px}
+button:focus-visible {outline:none; text-decoration:underline; text-underline-offset:.2em}
 button:disabled {opacity:.6}
 @media (hover:hover) {
   button:hover {transform:rotate(-1deg) translateY(-2px)}
@@ -100,6 +100,7 @@ article {padding:12px}
 #notice:not(:empty) {text-align:center; margin:25px auto}
 dialog {width:min(90%,480px); padding:5px; color:#232323; background:transparent; border:0; font-size:18px}
 dialog::backdrop {background:#161e3977}
+#guide {outline:none}
 #instructions form {padding:clamp(18px,5vw,29px)}
 #instructions mark {
   color:inherit;
@@ -124,7 +125,6 @@ body.landing {background:var(--blue); color:var(--paper)}
 .landing header button,.landing #book {color:var(--paper)}
 #start {color:var(--blue); font-weight:bold}
 #start::before {background:var(--paper); border-color:var(--paper)}
-.landing button:focus-visible {outline-color:var(--paper)}
 .welcome {letter-spacing:.25em; margin-bottom:10px}
 #detail {
   width:min(97%,760px); max-width:none; border:0; padding:10px 6px;
