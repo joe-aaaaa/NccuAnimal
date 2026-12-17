@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>政大動物園系</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="icons/calico.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="政大動物園系">
+  <meta property="og:description" content="新生報到！領取你的學生身分，在政大展開一段動物校園生活。">
+  <meta property="og:image" content="icons/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blue Cat">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="icons/share.png">
+  <link rel="stylesheet" href="style.css?v=student-id-11">
+  <script defer src="illustration.js?v=wildlife-8"></script>
+  <script defer src="script.js?v=wildlife-8"></script>
+</head>
+<body class="landing">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="ink">
+        <feTurbulence type="fractalNoise" baseFrequency=".085 .13" numOctaves="3" seed="15" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+  <header>
+    <button class="plain" id="back" hidden>回首頁</button>
+    <button class="plain" id="help">遊戲說明</button>
+  </header>
+  <main>
+    <section id="home">
+      <p class="welcome">新 生 報 到</p>
+      <h1 tabindex="-1">政大動物園系</h1>
+      <div id="cover"></div>
+      <button class="primary forward" id="start">領取學生身分</button>
+      <button class="plain" id="book">
+        <svg viewBox="0 0 32 26" width="29" aria-hidden="true">
+          <path d="M16 6Q9 1 2 4L3 22Q9 20 16 24Q24 20 30 22L29 4Q23 2 16 6V23M6 9L11 10M6 13L11 14M21 9L25 8"/>
+        </svg>學生證收藏冊
+      </button>
+    </section>
+    <section id="play" hidden>
+      <div class="picture"></div>
+      <article>
+        <small id="chapter"></small>
+        <h1 id="title" tabindex="-1"></h1>
+        <p id="story"></p>
+        <strong id="score"></strong>
+        <div id="choices"></div>
+      </article>
+    </section>
+    <section id="album" hidden>
+      <h1 tabindex="-1">學生證收藏冊</h1>
+      <p id="count"></p>
+      <div id="pages"></div>
+      <button class="primary forward" id="again">回到首頁</button>
+    </section>
+    <p id="notice" role="status"></p>
+  </main>
+  <dialog aria-labelledby="guide" id="instructions">
+    <form method="dialog">
+      <h2 id="guide">遊戲說明</h2>
+      <p>報到後，你有同樣的機會成為三花貓、流浪犬，或是後山的野生動物。若抽到野生動物，還會隨機決定你的物種。</p>
+      <p>按「繼續」往下讀，遇到岔路就選擇行動。有些遭遇由機會決定，部分結局會顯示幸福指數。</p>
+      <p>每次走到結局，你都會領到一張學生證，保存在這台裝置的瀏覽器裡。按「再玩一次」會回到首頁，再按「領取學生身分」才會重新抽取身分。</p>
+      <p>故事人物與情節均為虛構，含棄養、投毒與死亡情節。</p>
+      <button class="primary">知道了</button>
+    </form>
+  </dialog>
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <form method="dialog">
+      <div class="badge">
+        <div class="school">
+          <span>學生證 <span lang="en">STUDENT ID</span></span>
+          <span>政大動物園系</span>
+        </div>
+        <div class="student">
+          <div class="student-photo">
+            <div class="picture"></div>
+          </div>
+          <div class="fields">
+            <div>姓名　<b id="studentName"></b></div>
+            <div>學號　<span id="studentNumber"></span></div>
+            <div>物種　<span id="studentSpecies"></span></div>
+            <div id="studentScore"></div>
+            <h2 id="detailTitle" tabindex="-1" autofocus></h2>
+            <p></p>
+          </div>
+        </div>
+      </div>
+      <button class="primary">回到收藏冊</button>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>政大動物園系 · 三花貓</title>
+  <defs>
+    <filter id="edge" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" seed="15" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="head" d="M-8 -68L-6 -86Q-2 -90 10 -75Q19 -77 24 -74L35 -86Q39 -87 37 -65C55 -29 -15 -23 -13 -53Q-13 -62 -8 -68Z"/>
+    <path id="whiskers" d="M-3 -48L-20 -51M-4 -44L-18 -42M32 -49L48 -53M33 -45L47 -44"/>
+  </defs>
+  <rect width="512" height="512" fill="#003eca"/>
+  <g transform="translate(256 256) scale(6.15) translate(-14 60)" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="white" stroke-width="9" fill="white" filter="url(#edge)">
+      <use href="#head"/><use href="#whiskers"/>
+    </g>
+    <g stroke="#232323" stroke-width="2.65" fill="#232323">
+      <use href="#head" fill="#fff5e3"/>
+      <path d="M-8 -68L-6 -86Q-3 -88 10 -75Q8 -61 -12 -60Z" fill="#e8a351"/>
+      <path d="M24 -74L35 -86Q39 -87 37 -65L39 -60Q26 -58 24 -74Z"/>
+      <circle cx="4" cy="-53" r="2.65" stroke="none"/>
+      <circle cx="26" cy="-54" r="2.65" stroke="none"/>
+      <path d="M11 -49L17 -49L14 -46Z"/>
+      <path d="M14 -46Q12 -40 8 -44M14 -46Q17 -40 20 -44" fill="none"/>
+      <use href="#whiskers"/>
+    </g>
+  </g>
+</svg>

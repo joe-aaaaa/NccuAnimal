@@ -1,0 +1,197 @@
+{
+  "start": "dog-start",
+  "scenes": {
+    "dog-start": {
+      "randomNext": [
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-born-stray",
+        "dog-lost",
+        "dog-lost",
+        "dog-lost"
+      ]
+    },
+    "dog-born-stray": {
+      "title": "你出生在流浪狗群裡",
+      "text": "你比其他狗瘦小，找到的食物常被搶走。",
+      "choices": [
+        {
+          "label": "繼續",
+          "next": "dog-choice"
+        }
+      ]
+    },
+    "dog-lost": {
+      "title": "你和主人走散了",
+      "text": "散步時，一輛車嚇得你拔腿就跑。等你停下來，已經找不到主人了。",
+      "choices": [
+        {
+          "label": "回到走散的地方等主人",
+          "next": "dog-reunited"
+        },
+        {
+          "label": "先去找吃的",
+          "next": "dog-choice"
+        }
+      ]
+    },
+    "dog-choice": {
+      "title": "肚子餓了，你要怎麼找食物？",
+      "choices": [
+        {
+          "label": "學著自己獵捕",
+          "next": "dog-hunt"
+        },
+        {
+          "label": "到景美溪沿岸翻垃圾桶",
+          "next": "dog-food"
+        }
+      ]
+    },
+    "dog-hunt": {
+      "title": "你開始在校園附近獵捕野生動物",
+      "text": "有時能找到食物，有時你還是餓著肚子。你得找個地方落腳。",
+      "choices": [
+        {
+          "label": "繼續",
+          "next": "dog-location"
+        }
+      ]
+    },
+    "dog-food": {
+      "title": "你吃了垃圾桶裡的雞腿",
+      "text": "沒過多久，你就不舒服到站不起來。",
+      "choices": [
+        {
+          "label": "繼續",
+          "next": "dog-food-outcome"
+        }
+      ]
+    },
+    "dog-food-outcome": {
+      "randomNext": [
+        "dog-adopted",
+        "dog-poisoned"
+      ]
+    },
+    "dog-location": {
+      "title": "你要去哪裡？",
+      "choices": [
+        {
+          "label": "待在山上",
+          "next": "dog-tnr"
+        },
+        {
+          "label": "待在山下",
+          "next": "dog-downhill"
+        },
+        {
+          "label": "待在景美溪",
+          "next": "dog-river"
+        }
+      ]
+    },
+    "dog-tnr": {
+      "title": "你在山上向人討食",
+      "text": "後來有人把你帶走絕育，再讓你回到原本活動的地方。",
+      "choices": [
+        {
+          "label": "繼續",
+          "next": "dog-campus-outcome"
+        }
+      ]
+    },
+    "dog-downhill": {
+      "randomNext": [
+        "dog-chased",
+        "dog-pack",
+        "dog-campus-outcome"
+      ]
+    },
+    "dog-chased": {
+      "title": "有人朝你丟石頭，把你趕走",
+      "text": "你得重新找個地方落腳。",
+      "choices": [
+        {
+          "label": "重新選地點",
+          "next": "dog-location"
+        }
+      ]
+    },
+    "dog-river": {
+      "randomNext": [
+        "dog-puppies",
+        "dog-queen"
+      ]
+    },
+    "dog-campus-outcome": {
+      "randomNext": [
+        "dog-survive",
+        "dog-campus-star"
+      ]
+    },
+    "dog-adopted": {
+      "title": "你被救起，後來有了新家",
+      "score": 6
+    },
+    "dog-poisoned": {
+      "title": "你沒能撐過這次食物中毒",
+      "score": 1
+    },
+    "dog-puppies": {
+      "title": "你組建了自己的流浪小家庭",
+      "text": "小狗有的死去，有的離開。你仍得繼續在溪邊找食物。",
+      "score": 1
+    },
+    "dog-pack": {
+      "title": "你加入狗狗幫派，慘遭逮捕",
+      "text": "狗群咬傷人後，你被捕獲，最後遭到安樂死。",
+      "score": 2
+    },
+    "dog-survive": {
+      "title": "你成為永遠岩壁的政大生",
+      "text": "每天你還是要自己找食物和可以休息的地方。",
+      "score": 3
+    },
+    "dog-campus-star": {
+      "title": "你成了校園明星旺旺",
+      "text": "「旺旺！」下課鐘聲一響，同學們就圍過來叫你的名字。有人拿出手機，也有人拆開了手上的零食。",
+      "choices": [
+        {
+          "label": "看看後來發生了什麼",
+          "next": "dog-campus-star-outcome"
+        }
+      ]
+    },
+    "dog-queen": {
+      "title": "你加入了狗后的陣營",
+      "text": "大家叫她「狗后」。她每天在景美溪邊過量餵食，放養了一大群狗。你跟著狗群四處追人，連晨跑的同學也開始繞路。",
+      "score": 2
+    },
+    "dog-campus-star-outcome": {
+      "randomNext": [
+        "dog-campus-star-heavy",
+        "dog-campus-star-poison"
+      ]
+    },
+    "dog-campus-star-heavy": {
+      "title": "你成為一隻胖嘟嘟的校園明星",
+      "text": "早餐吃了三次，午餐又有四份。以前你總跑在校車前頭，現在走到半坡就想趴下來。",
+      "score": 4
+    },
+    "dog-campus-star-poison": {
+      "title": "你成為校園明星，卻被投毒",
+      "text": "有人在你常休息的校門口投毒。你吃下食物後倒在路邊，路過的同學陪你趕往醫院。",
+      "score": 1
+    },
+    "dog-reunited": {
+      "title": "你終於等到了那個熟悉的身影",
+      "text": "你在走散的路口等了好久。天快黑時，遠處終於有人喊了你的名字。你一頭撲進主人懷裡，尾巴搖得整個屁股都跟著晃。主人替你繫好牽繩，輕輕說了聲：「走，我們回家。」",
+      "score": 6
+    }
+  }
+}

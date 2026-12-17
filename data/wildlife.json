@@ -1,0 +1,175 @@
+{
+  "start": "wildlife-start",
+  "scenes": {
+    "wildlife-start": {
+      "randomNext": [
+        "wildlife-mongoose",
+        "wildlife-pangolin",
+        "wildlife-magpie",
+        "wildlife-civet",
+        "wildlife-muntjac",
+        "wildlife-flying-squirrel",
+        "wildlife-eagle",
+        "wildlife-snake"
+      ]
+    },
+    "wildlife-mongoose": {
+      "title": "你是一隻食蟹獴",
+      "text": "你沿著景美溪的石縫找螃蟹，忽然聞到校園那頭飄來一陣飯香。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-pangolin": {
+      "title": "你是一隻穿山甲",
+      "text": "天暗了，你從藏身處探出頭，沿著山坡出發。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-magpie": {
+      "title": "你是一隻台灣藍鵲",
+      "text": "你停在後山步道旁的樹梢，看著底下的人走過。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-civet": {
+      "title": "你是一隻白鼻心",
+      "text": "校園的燈一盞盞亮起，你穿過樹影，往坡下走。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-muntjac": {
+      "title": "你是一隻山羌",
+      "text": "你從林子裡探出頭，聽見步道上傳來腳步聲。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-flying-squirrel": {
+      "title": "你是一隻大赤鼯鼠",
+      "text": "夜裡，你從枝頭躍出，滑向山坡另一側的樹。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-eagle": {
+      "title": "你是一隻大冠鷲",
+      "text": "你在山坡上空盤旋，從高處看見校園和景美溪。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-snake": {
+      "title": "你是一條紅斑蛇",
+      "text": "早晨的石階曬得暖暖的。你從草叢裡探出頭，感覺到一陣腳步聲。",
+      "choices": [{ "label": "繼續", "next": "wildlife-event" }]
+    },
+    "wildlife-event": {
+      "randomNext": ["wildlife-bitten", "wildlife-food", "wildlife-move"]
+    },
+    "wildlife-bitten": {
+      "title": "你被流浪貓咬傷了",
+      "text": "你逃到隱蔽的地方，停下來休息。",
+      "choices": [{ "label": "繼續", "next": "wildlife-ending" }]
+    },
+    "wildlife-food": {
+      "title": "你遇到其他動物在搶食",
+      "text": "你離開原本覓食的地方，打算到別處找吃的。",
+      "choices": [{ "label": "繼續", "next": "wildlife-ending" }]
+    },
+    "wildlife-move": {
+      "title": "你熟悉的棲地被犬貓占據",
+      "text": "你離開原本活動的地方，到政大校園外找新的住處。",
+      "choices": [{ "label": "繼續", "next": "wildlife-ending" }]
+    },
+    "wildlife-ending": {
+      "randomNext": ["wildlife-family", "wildlife-long-life", "wildlife-death"]
+    },
+    "wildlife-family": {
+      "score": 6,
+      "variants": {
+        "eagle": {
+          "title": "你的孩子成為山林裡的新獵人",
+          "text": "你的孩子在枝頭守了一上午，終於看見落葉堆裡有條蜥蜴探出頭。牠俯衝下去，第一次靠自己抓到了午餐。今天你可以晚點下班了！"
+        },
+        "flying-squirrel": {
+          "title": "你的孩子考取樹林滑翔執照",
+          "text": "路考最後一關，從宿舍旁的大樹滑到對面樹幹。你的孩子一躍而下，張開飛膜，穩穩抱住樹幹。你在後頭鬆了口氣，這次總算沒抱錯考官。"
+        },
+        "muntjac": {
+          "title": "你帶孩子入住高級的深山地段",
+          "text": "新家坐落在步道盡頭再往裡走的山谷，門前有嫩葉，屋後有山泉。你最滿意的是，孩子午睡時，終於聽不見登山隊的藍牙喇叭了。"
+        },
+        "magpie": {
+          "title": "你的孩子加入家族的空襲機隊",
+          "text": "後山的巢邊傳來警戒聲，你的孩子第一次跟著長輩俯衝，合力把靠近鳥巢的老鷹趕走。回到枝頭，全家七嘴八舌地講起剛才那一仗。"
+        },
+        "civet": {
+          "title": "你的孩子學會特技「走鋼索」",
+          "text": "校園熄燈後，你的孩子踩上纜線，伸長尾巴保持平衡，一步步走到對街的果樹上。等你跟過去，最熟的那顆果子已經只剩果核了。"
+        },
+        "pangolin": {
+          "title": "你的孩子成為地下挖掘工程師",
+          "text": "你的孩子用前爪挖開山坡上的硬土，沒多久就打通了第一條通往蟻窩的隧道。你探頭進去驗收，剛好趕上開飯。"
+        },
+        "mongoose": {
+          "title": "你的孩子通過兩棲特攻隊考試",
+          "text": "景美溪畔的最後一道考題，是徒手抓住一隻螃蟹。你的孩子沿著溪岸追進淺水，從石縫裡撈出考題，叼上岸就把它吃了。"
+        },
+        "snake": {
+          "title": "你的孩子解鎖第一款新皮膚",
+          "text": "小紅斑蛇在粗糙的樹皮上蹭了蹭吻端，再從石縫間慢慢鑽過，留下了一整件透明的舊外套。月光下，身上的紅斑比昨天更亮眼了。"
+        }
+      }
+    },
+    "wildlife-long-life": {
+      "score": 3,
+      "variants": {
+        "eagle": {
+          "title": "你開始每天陪學生等公車",
+          "text": "你活得比朋友久，天天準時落在站牌上。等車的學生換了一屆又一屆，只有你從來沒上過車。"
+        },
+        "flying-squirrel": {
+          "title": "你混到一張政大畢業證書",
+          "text": "你活得比朋友久，每晚滑過教室窗前，旁聽了好多年。畢業典禮這天，你終於也有了合身的學士帽。"
+        },
+        "muntjac": {
+          "title": "你成爲新生必認識的學長",
+          "text": "你活得比朋友久，每年新生導覽走到後山，總有人指著你說：「那位學長比系主任還早入學！」"
+        },
+        "magpie": {
+          "title": "你當上了山上校區的山大王",
+          "text": "你活得比朋友久，從樹梢到教室屋頂都是你的地盤。你一開嗓，整座山都知道大王來巡山了。"
+        },
+        "civet": {
+          "title": "你成了後山的警衛",
+          "text": "你活得比朋友久，天一黑你就準時上工，沿著步道巡邏。誰又在半夜偷偷上山，你最清楚。"
+        },
+        "pangolin": {
+          "title": "你在大家的照顧下慢慢老去",
+          "text": "你活得比朋友久，大家走過你的洞口時，總會放輕腳步。日子一天天過去，你的白鬍子都快拖到地上了。"
+        },
+        "mongoose": {
+          "title": "你找到了免費的自助餐廳",
+          "text": "你活得比朋友久，午休鐘聲一響，你就從草叢裡鑽出來。同學遠遠看見你，就知道該吃飯了。"
+        },
+        "snake": {
+          "title": "你跟著登山客去了指南宮",
+          "text": "你活得比朋友久，某天，你沿著石階一路蜿蜒上山。聽見廟裡的鐘聲時，正好趕上山頂的夕陽。"
+        }
+      }
+    },
+    "wildlife-death": {
+      "title": "你被流浪狗追上了",
+      "text": "你沒能逃過這次追逐。",
+      "score": 0,
+      "variants": {
+        "eagle": {
+          "title": "你被流浪貓抓住了",
+          "text": "你降落在草地上，還沒來得及再度展翅，就被藏在草叢裡的貓撲倒了。"
+        },
+        "magpie": {
+          "title": "你被流浪貓抓住了",
+          "text": "你跳下樹枝找食物，沒注意到身後悄悄靠近的貓。這一次，你沒能飛回樹梢。"
+        },
+        "flying-squirrel": {
+          "title": "你被流浪貓抓住了",
+          "text": "你滑翔落在低矮的樹幹上，一隻貓突然撲來。你沒能再回到樹洞裡。"
+        },
+        "snake": {
+          "title": "你被驚慌的學生打死了",
+          "text": "你只是想穿過步道，回到另一頭的草叢。迎面而來的學生嚇了一跳，慌亂中出手打死了你。"
+        }
+      }
+    }
+  }
+}
