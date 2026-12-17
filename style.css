@@ -50,7 +50,7 @@ button:nth-child(even)::before {transform:rotate(.45deg)}
   filter:url(#ink);
 }
 #back::before {transform:rotate(180deg)}
-button:focus-visible {outline:none; text-decoration:underline; text-underline-offset:.2em}
+button:focus-visible {outline:none}
 button:disabled {opacity:.6}
 @media (hover:hover) {
   button:hover {transform:rotate(-1deg) translateY(-2px)}
